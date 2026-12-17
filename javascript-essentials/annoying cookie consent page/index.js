@@ -1,6 +1,6 @@
-import popupImg from 'images\bugatti.jpg'
-import popupImg1 from 'images\loading.svg'
-import popupImg2 from 'images\pirate.gif'
+
+import popupImg1 from './images/loading.svg'
+import popupImg2 from './images/pirate.gif'
 
 const modal = document.getElementById('modal')
 const modalCloseBtn = document.getElementById('modal-close-btn')
