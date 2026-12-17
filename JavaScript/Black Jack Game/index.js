@@ -25,6 +25,11 @@ function getRandomCard() {
         return randomNumber
     }
 }
+const startBtn = document.getElementById("start-btn")
+const newCardBtn = document.getElementById("new-card-btn")
+
+startBtn.addEventListener("click", startGame)
+newCardBtn.addEventListener("click", newCard)
 
 function startGame() {
     isAlive = true
