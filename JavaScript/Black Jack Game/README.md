@@ -1,4 +1,4 @@
-# Blackjack Game
+# Blackjack Game  Live Link --https://blackjack-game-jet.vercel.app/
 
 Interactive browser-based Blackjack game built with HTML, CSS, and JavaScript while working through [Scrimba's Fullstack Developer Path](https://scrimba.com/fullstack-path-c0fullstack).
 
